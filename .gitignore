@@ -1,0 +1,23 @@
+/.env
+/.env.*
+!/.env.example
+/api key groq.txt
+*api*key*.txt
+*secret*.txt
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.cache/
+*.tmp
+*.log
+/storage/
+/data/documents/*.pdf
+/Cahier_des_charges_Mini_projet_RAG.docx
+/Fiche_reponse_Mini_projet_RAG.docx
+/livrables/
+~$*
+/PROJECT_STATUS.md
+/scripts/fill_response_sheet.py

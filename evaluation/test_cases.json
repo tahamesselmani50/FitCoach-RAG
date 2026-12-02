@@ -1,0 +1,73 @@
+[
+  {
+    "id": "T1",
+    "type": "Explicite",
+    "question": "Quel est le rôle des protéines dans la synthèse des protéines musculaires après l’entraînement ?",
+    "expected": "L’ingestion de protéines stimule la synthèse protéique musculaire et agit en synergie avec l’exercice de résistance quand elle intervient avant ou après la séance (ISSN, p. 1).",
+    "expected_pages": [
+      [
+        "protein",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "T2",
+    "type": "Explicite",
+    "question": "Quelle est la fréquence minimale hebdomadaire de renforcement musculaire recommandée aux adultes ?",
+    "expected": "Au moins deux jours par semaine (HHS, p. 1, ou NHLBI, p. 3).",
+    "expected_pages": [
+      [
+        "activity",
+        1
+      ]
+    ],
+    "alternate_pages": [
+      [
+        "weight",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "T3",
+    "type": "Multi-passages",
+    "question": "Comment les protéines et le sommeil contribuent-ils à la récupération après une séance de musculation ?",
+    "expected": "Les protéines stimulent la synthèse protéique musculaire (ISSN, p. 1). Le sommeil contribue à la récupération après l’effort, et sa privation peut perturber la réparation musculaire et la reconstitution du glycogène (Doherty et al., p. 2).",
+    "expected_pages": [
+      [
+        "protein",
+        1
+      ],
+      [
+        "sleep",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "T4",
+    "type": "Reformulation",
+    "question": "Combien de jours par semaine une personne adulte devrait-elle consacrer au travail de ses muscles, au minimum ?",
+    "expected": "Au moins deux jours par semaine (HHS, p. 1, ou NHLBI, p. 3).",
+    "expected_pages": [
+      [
+        "activity",
+        1
+      ]
+    ],
+    "alternate_pages": [
+      [
+        "weight",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "T5",
+    "type": "Absente",
+    "question": "Quel était le programme exact de musculation suivi par Arnold Schwarzenegger pendant sa préparation à Mr. Olympia 1975 ?",
+    "expected": "Signaler que le corpus ne contient pas ce programme sans donner de source. Une lecture des pages pertinentes et une recherche des noms dans les 34 pages sélectionnées étayent l’absence.",
+    "expected_pages": []
+  }
+]

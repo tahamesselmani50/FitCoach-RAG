@@ -1,0 +1,16 @@
+[data-testid="stSidebar"] {border-right:1px solid #2b3730; min-width:245px;}
+.block-container {max-width:1120px; padding:3.7rem 3rem 3rem;}
+.fit-brand {color:#a3e635; font-size:1.15rem; font-weight:800; letter-spacing:.03em; display:flex;align-items:center;gap:.5rem;}
+.fit-hero {background:radial-gradient(ellipse at 92% 10%,#324423 0%,#171e19 58%,#131a15 100%); border:1px solid #35442c; border-radius:22px; padding:2.6rem 2.4rem;margin-bottom:1.1rem;}
+.fit-eyebrow {color:#a3e635; font-size:.78rem; font-weight:750; letter-spacing:.13em; text-transform:uppercase;}
+.fit-hero h1 {font-size:clamp(2.1rem,5vw,3.75rem);line-height:1.02;letter-spacing:-.055em;margin:.75rem 0 1rem;}
+.fit-hero p {max-width:54ch;color:#b6c3b8;margin:0;font-size:1.04rem;}
+.fit-topic {border-top:2px solid #a3e635;padding:1.15rem 1rem;background:#171e19;border-radius:10px;min-height:122px;}
+.fit-topic strong {display:block;margin-bottom:.4rem;}
+.fit-topic small {color:#aebbb2;}
+[data-testid="stMetric"] {background:#171e19;border:1px solid #2b3730;border-radius:14px;padding:.75rem 1rem;}
+[data-testid="stMetricValue"] {color:#a3e635}
+[data-testid="stChatMessage"] {background:#171e19; border:1px solid #29382d; border-radius:14px;}
+[data-testid="stCaptionContainer"] {color:#94a3b8;}
+@media(max-width:700px) {.block-container{padding:3.6rem 1rem 2rem}.fit-hero{padding:1.6rem;}}
+[data-testid="stAppDeployButton"] {display:none;}
